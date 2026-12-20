@@ -1,0 +1,55 @@
+# ---------- Build output ----------
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+Publish/
+publish/
+*.nupkg
+
+# ---------- Visual Studio / Rider / VS Code ----------
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+*.cache
+
+# ---------- Tests ----------
+TestResults/
+*.trx
+*.coverage
+
+# ---------- LearnSharp data (never upload a database or personal settings) ----------
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+*.sqlite
+settings.ini
+
+# ---------- Exports made while testing the app ----------
+*.xlsx
+*.pdf
+
+# ---------- Local tools ----------
+.claude/
+
+# ---------- Windows ----------
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.log
+*.tmp
+
+# ---------- Private working notes (stay on this PC) ----------
+CLAUDE.md
+START_HERE.bat
+DEFENSE_GUIDE.md
+SLIDES_OUTLINE.md
+REAL_PRODUCT.md
+SECURITY_FIXES.md
+UI_UPGRADE.md

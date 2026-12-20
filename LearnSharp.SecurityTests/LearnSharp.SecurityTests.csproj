@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Console program that attacks LearnSharp on purpose and prints a PASS/FAIL table.
+    It references the real LearnSharp project, so it tests the REAL AuthService, repositories
+    and forms, but on a temporary database (never the user's learnsharp.db).
+    UseWindowsForms is needed because some tests open the admin forms as a student.
+  -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <RootNamespace>LearnSharp.SecurityTests</RootNamespace>
+    <AssemblyName>LearnSharp.SecurityTests</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\LearnSharp\LearnSharp.csproj" />
+  </ItemGroup>
+
+</Project>

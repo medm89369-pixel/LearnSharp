@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <RootNamespace>LearnSharp</RootNamespace>
+    <AssemblyName>LearnSharp</AssemblyName>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ApplicationIcon>LearnSharp.ico</ApplicationIcon>
+
+    <!-- Product information: shown in the .exe properties (Details tab) and in Settings > About -->
+    <Product>LearnSharp</Product>
+    <Title>LearnSharp</Title>
+    <Description>LearnSharp - learn C# step by step with slides, quizzes and progress tracking.</Description>
+    <Company>LearnSharp</Company>
+    <Authors>LearnSharp</Authors>
+    <Copyright>Copyright © 2026 LearnSharp</Copyright>
+    <Version>1.0.0</Version>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <!-- Keep the version plain "1.0.0" (no "+commit" suffix added by the SDK) -->
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- The same icon is embedded so every window can show it (see Theming.AppIcon) -->
+    <EmbeddedResource Include="LearnSharp.ico" LogicalName="LearnSharp.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="ClosedXML" Version="0.105.1" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.16" />
+  </ItemGroup>
+
+</Project>
